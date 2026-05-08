@@ -1,6 +1,6 @@
 {
   "name": "registry-url",
-  "version": "3.1.0-lineaje-01",
+  "version": "3.1.5-lineaje-01",
   "description": "Get the set npm registry URL",
   "license": "MIT",
   "contributors": [
@@ -45,5 +45,11 @@
     "pify": "^2.3.0",
     "require-uncached": "^1.0.2",
     "xo": "*"
+  },
+  "overrides": {
+    "tar": ">=4.4.19"
+  },
+  "resolutions": {
+    "tar": ">=4.4.19"
   }
 }
