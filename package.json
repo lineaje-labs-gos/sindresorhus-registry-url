@@ -1,9 +1,18 @@
 {
   "name": "registry-url",
-  "version": "3.1.0",
+  "version": "3.1.0-lineaje-01",
   "description": "Get the set npm registry URL",
   "license": "MIT",
-  "repository": "sindresorhus/registry-url",
+  "contributors": [
+    {
+      "name": "Lineaje DepFixer",
+      "email": "221268890+Lineaje-DepFixer@users.noreply.github.com"
+    }
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/lineaje-labs-gos/sindresorhus-registry-url"
+  },
   "author": {
     "name": "Sindre Sorhus",
     "email": "sindresorhus@gmail.com",
