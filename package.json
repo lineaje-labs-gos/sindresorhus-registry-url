@@ -1,6 +1,6 @@
 {
   "name": "registry-url",
-  "version": "3.0.1-lineaje-01",
+  "version": "3.0.2-lineaje-01",
   "description": "Get the set npm registry URL",
   "license": "MIT",
   "contributors": [
@@ -43,5 +43,13 @@
   "devDependencies": {
     "mocha": "*",
     "require-uncached": "^1.0.2"
+  },
+  "overrides": {
+    "minimist": ">=0.2.4",
+    "deep-extend": ">=0.6.0"
+  },
+  "resolutions": {
+    "minimist": ">=0.2.4",
+    "deep-extend": ">=0.6.0"
   }
 }
